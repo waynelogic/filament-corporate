@@ -1,0 +1,19 @@
+<?php
+
+namespace Waynelogic\Corporate\Filament\Resources\Departments\Pages;
+
+use Filament\Actions\DeleteAction;
+use Filament\Resources\Pages\EditRecord;
+use Waynelogic\Corporate\Filament\Resources\Departments\DepartmentResource;
+
+class EditDepartment extends EditRecord
+{
+    protected static string $resource = DepartmentResource::class;
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            DeleteAction::make(),
+        ];
+    }
+}
